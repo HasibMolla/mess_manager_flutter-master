@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "888757836079",
+    "project_id": "mess-management-757",
+    "storage_bucket": "mess-management-757.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888757836079:android:ba986cfcab3cacb24669da",
+        "android_client_info": {
+          "package_name": "com.example.mass_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7DssotafEN3X1LJdDVt3HpXilBPjJ2gQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

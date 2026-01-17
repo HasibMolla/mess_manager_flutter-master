@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "mess-management-757",
+          "appId": "1:888757836079:android:ba986cfcab3cacb24669da",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "mess-management-757",
+          "configurations": {
+            "android": "1:888757836079:android:ba986cfcab3cacb24669da",
+            "ios": "1:888757836079:ios:07aeebb1f18810b14669da",
+            "macos": "1:888757836079:ios:07aeebb1f18810b14669da",
+            "web": "1:888757836079:web:a9bbb13161e3ce1d4669da",
+            "windows": "1:888757836079:web:aa8b697207f0299b4669da"
+          }
+        }
+      }
+    }
+  }
+}
